@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kudos System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <div>
+        <h1>Kudos Portal</h1>
+        <p>Send appreciation to colleagues and view the latest kudos.</p>
+      </div>
+      <div id="current-user-panel" class="user-panel">
+        <label for="current-user">Signed in as</label>
+        <select id="current-user"></select>
+        <span id="user-role" class="badge"></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="form-card">
+        <h2>Give Kudos</h2>
+        <form id="kudos-form">
+          <div class="field">
+            <label for="recipient">Recipient</label>
+            <select id="recipient"></select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" maxlength="500" placeholder="Write a short message of appreciation..."></textarea>
+          </div>
+          <div class="actions">
+            <button type="submit">Send Kudos</button>
+          </div>
+          <div id="form-feedback" class="feedback"></div>
+        </form>
+      </section>
+
+      <section class="feed-card">
+        <div class="feed-header">
+          <h2>Recent Kudos</h2>
+          <button id="refresh-feed" class="secondary">Refresh</button>
+        </div>
+        <div id="feed-list" class="feed-list"></div>
+        <div id="feed-feedback" class="feedback"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
